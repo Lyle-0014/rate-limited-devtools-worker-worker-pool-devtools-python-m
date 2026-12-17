@@ -1,0 +1,19 @@
+# rate-limited-devtools-worker-worker-pool-devtools-python-m
+
+> A Python queue worker that rate-limits build and release jobs with clear diagnostics.
+
+## What this repository proves
+
+User outcome: A compact migration shape for consuming, rate-limiting, and acknowledging build jobs.
+Use case: devtools-queue-worker
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.queue.consume`
+
+Infrai capabilities used: queue.publish, queue.consume, queue.ack
+Runnable entry points: see README.md
+Verification sources: `test_queue_worker.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
